@@ -38,4 +38,5 @@ if __name__ == "__main__":
     print("Quản lý thiết bị phòng Lab")
     print("Test mượn TB01:", muon_thiet_bi("TB01", "25S1020082", 3))
     print("Số lượng đang mượn:", xem_dang_muon())
-    
+    print("Test trả TB01 (giữ 5 ngày - trễ 2 ngày), phạt:", tra_thiet_bi("TB01", 5))
+    print("Số lượng đang mượn sau khi trả:", xem_dang_muon())
